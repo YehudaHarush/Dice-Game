@@ -1,0 +1,170 @@
+body {
+  background: linear-gradient(45deg, #1a1a1a, #2c3e50);
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+  font-family: "Indie Flower", cursive;
+  color: #fff;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.game-controls {
+  margin: 20px 0;
+}
+
+.btn {
+  background: #e74c3c;
+  border: none;
+  padding: 10px 20px;
+  margin: 0 10px;
+  border-radius: 5px;
+  color: white;
+  font-size: 1.2em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #c0392b;
+  transform: scale(1.05);
+}
+
+h1 {
+  margin: 30px;
+  font-family: "Lobster", cursive;
+  text-shadow: 5px 0 #232931;
+  font-size: 4rem;
+  color: #4ecca3;
+}
+
+.game-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin: 30px 0;
+}
+
+.dice {
+  text-align: center;
+  position: relative;
+}
+
+.dice p {
+  font-size: 2rem;
+  color: #4ecca3;
+  margin: 0;
+}
+
+.img1,
+.img2 {
+  width: 150px;
+  transition: transform 0.5s ease;
+}
+
+.rolling {
+  animation: roll 0.6s ease;
+}
+
+@keyframes roll {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.score {
+  font-size: 1.5em;
+  color: #4ecca3;
+}
+
+.rounds {
+  font-size: 1.3em;
+  color: #fff;
+}
+
+.game-history {
+  max-width: 600px;
+  margin: 30px auto;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.game-history h3 {
+  color: #4ecca3;
+  margin-top: 0;
+}
+
+#historyList {
+  list-style: none;
+  padding: 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+#historyList li {
+  padding: 5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.winner-badge {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  background: #f1c40f;
+  color: #2c3e50;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+  transform: rotate(15deg);
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  margin-top: 5%;
+  color: #eeeeee;
+  text-align: center;
+  font-family: "Indie Flower", cursive;
+}
+
+.sound-control {
+  margin-top: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .game-area {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+
+  .img1,
+  .img2 {
+    width: 100px;
+  }
+}
